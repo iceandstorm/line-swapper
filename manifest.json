@@ -1,0 +1,9 @@
+{
+	"id": "line-swapper",
+	"name": "Line Swapper",
+	"version": "1.0.0",
+	"minAppVersion": "1.8.7",
+	"description": "Move the current line or the selected lines up and down.",
+	"author": "Tom",
+	"isDesktopOnly": false
+}
